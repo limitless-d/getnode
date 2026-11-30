@@ -6970,3 +6970,16 @@ requests.exceptions.ConnectionError: ('Connection aborted.', RemoteDisconnected(
 2026-11-29 10:05:00,336 - getnode - INFO - crawler.py:46 - 已使用API次数: 700/小时
 2026-11-29 10:05:09,352 - getnode - INFO - main.py:26 - 共收集到 35 个有效节点文件链接
 2026-11-29 10:05:09,352 - getnode - INFO - main.py:32 - 链接已保存至 output/urls.txt
+2026-11-30 11:19:51,486 - getnode - INFO - main.py:14 - === 开始执行爬虫任务（全量模式 + 内容验证）===
+2026-11-30 11:19:56,163 - getnode - INFO - crawler.py:104 - 仓库搜索完成，共 50 个仓库
+2026-11-30 11:19:56,163 - getnode - INFO - main.py:18 - 发现 50 个相关仓库
+2026-11-30 11:20:28,531 - getnode - INFO - crawler.py:46 - 已使用API次数: 100/小时
+2026-11-30 11:21:17,986 - getnode - INFO - crawler.py:46 - 已使用API次数: 200/小时
+2026-11-30 11:22:09,734 - getnode - INFO - crawler.py:46 - 已使用API次数: 300/小时
+2026-11-30 11:22:34,146 - getnode - INFO - crawler.py:46 - 已使用API次数: 400/小时
+2026-11-30 11:23:04,605 - getnode - INFO - crawler.py:46 - 已使用API次数: 500/小时
+2026-11-30 11:23:24,353 - getnode - INFO - crawler.py:46 - 已使用API次数: 600/小时
+2026-11-30 11:23:45,241 - getnode - INFO - crawler.py:46 - 已使用API次数: 700/小时
+2026-11-30 11:24:11,635 - getnode - INFO - crawler.py:46 - 已使用API次数: 800/小时
+2026-11-30 11:24:35,522 - getnode - INFO - main.py:26 - 共收集到 50 个有效节点文件链接
+2026-11-30 11:24:35,523 - getnode - INFO - main.py:32 - 链接已保存至 output/urls.txt
