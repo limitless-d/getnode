@@ -1,1 +1,16 @@
 
+2026-12-04 08:43:32,028 - getnode - INFO - main.py:14 - === 开始执行爬虫任务（全量模式 + 内容验证）===
+2026-12-04 08:43:36,165 - getnode - INFO - crawler.py:104 - 仓库搜索完成，共 50 个仓库
+2026-12-04 08:43:36,165 - getnode - INFO - main.py:18 - 发现 50 个相关仓库
+2026-12-04 08:44:14,681 - getnode - INFO - crawler.py:46 - 已使用API次数: 100/小时
+2026-12-04 08:45:05,304 - getnode - INFO - crawler.py:46 - 已使用API次数: 200/小时
+2026-12-04 08:45:35,220 - getnode - INFO - crawler.py:46 - 已使用API次数: 300/小时
+2026-12-04 08:46:06,694 - getnode - INFO - crawler.py:46 - 已使用API次数: 400/小时
+2026-12-04 08:46:37,058 - getnode - INFO - crawler.py:46 - 已使用API次数: 500/小时
+2026-12-04 08:47:08,040 - getnode - INFO - crawler.py:46 - 已使用API次数: 600/小时
+2026-12-04 08:47:44,563 - getnode - INFO - crawler.py:46 - 已使用API次数: 700/小时
+2026-12-04 08:48:19,865 - getnode - INFO - crawler.py:46 - 已使用API次数: 800/小时
+2026-12-04 08:48:43,026 - getnode - INFO - crawler.py:46 - 已使用API次数: 900/小时
+2026-12-04 08:49:09,145 - getnode - INFO - crawler.py:46 - 已使用API次数: 1000/小时
+2026-12-04 08:49:24,829 - getnode - INFO - main.py:26 - 共收集到 49 个有效节点文件链接
+2026-12-04 08:49:24,830 - getnode - INFO - main.py:32 - 链接已保存至 output/urls.txt
