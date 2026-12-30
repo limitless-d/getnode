@@ -496,3 +496,25 @@
 2026-12-29 21:54:05,997 - getnode - INFO - crawler.py:46 - 已使用API次数: 2200/小时
 2026-12-29 21:54:09,184 - getnode - INFO - main.py:26 - 共收集到 50 个有效节点文件链接
 2026-12-29 21:54:09,185 - getnode - INFO - main.py:32 - 链接已保存至 output/urls.txt
+2026-12-30 23:22:41,541 - getnode - INFO - main.py:14 - === 开始执行爬虫任务（全量模式 + 内容验证）===
+2026-12-30 23:22:45,601 - getnode - INFO - crawler.py:104 - 仓库搜索完成，共 50 个仓库
+2026-12-30 23:22:45,601 - getnode - INFO - main.py:18 - 发现 50 个相关仓库
+2026-12-30 23:23:10,487 - getnode - INFO - crawler.py:46 - 已使用API次数: 100/小时
+2026-12-30 23:23:31,238 - getnode - INFO - crawler.py:46 - 已使用API次数: 200/小时
+2026-12-30 23:23:55,285 - getnode - INFO - crawler.py:46 - 已使用API次数: 300/小时
+2026-12-30 23:24:08,419 - getnode - INFO - crawler.py:46 - 已使用API次数: 400/小时
+2026-12-30 23:24:29,061 - getnode - INFO - crawler.py:46 - 已使用API次数: 500/小时
+2026-12-30 23:24:58,881 - getnode - INFO - crawler.py:46 - 已使用API次数: 600/小时
+2026-12-30 23:25:31,599 - getnode - INFO - crawler.py:46 - 已使用API次数: 700/小时
+2026-12-30 23:25:50,215 - getnode - INFO - crawler.py:46 - 已使用API次数: 800/小时
+2026-12-30 23:26:08,394 - getnode - INFO - crawler.py:46 - 已使用API次数: 900/小时
+2026-12-30 23:26:27,940 - getnode - INFO - crawler.py:46 - 已使用API次数: 1000/小时
+2026-12-30 23:26:53,923 - getnode - INFO - crawler.py:46 - 已使用API次数: 1100/小时
+2026-12-30 23:27:08,745 - getnode - INFO - crawler.py:46 - 已使用API次数: 1200/小时
+2026-12-30 23:27:22,847 - getnode - INFO - crawler.py:46 - 已使用API次数: 1300/小时
+2026-12-30 23:27:36,392 - getnode - INFO - crawler.py:46 - 已使用API次数: 1400/小时
+2026-12-30 23:27:53,393 - getnode - INFO - crawler.py:46 - 已使用API次数: 1500/小时
+2026-12-30 23:28:09,321 - getnode - INFO - crawler.py:46 - 已使用API次数: 1600/小时
+2026-12-30 23:28:31,505 - getnode - INFO - crawler.py:46 - 已使用API次数: 1700/小时
+2026-12-30 23:28:33,337 - getnode - INFO - main.py:26 - 共收集到 49 个有效节点文件链接
+2026-12-30 23:28:33,338 - getnode - INFO - main.py:32 - 链接已保存至 output/urls.txt
