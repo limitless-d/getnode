@@ -23,18 +23,15 @@ https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub6.txt
 https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub7.txt
 https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub8.txt
 https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub9.txt
-https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub
 https://raw.githubusercontent.com/gslege/CloudflareIP/main/Vless.txt
 https://raw.githubusercontent.com/hello-world-1989/cn-news/main/clash-free.yaml
 https://raw.githubusercontent.com/hello-world-1989/cn-news/main/clash-test.yaml
 https://raw.githubusercontent.com/hello-world-1989/cn-news/main/clash.yaml
 https://raw.githubusercontent.com/hello-world-1989/cn-news/main/end-gfw-together-ss
-https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_SS+All_RUS.txt
 https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_SS_WEAK_DPI_RUS.txt
 https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt
 https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS_mobile.txt
 https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Vless-Reality-White-Lists-Rus-Mobile.txt
-https://raw.githubusercontent.com/itsyebekhe/PSG/main/config.txt
 https://raw.githubusercontent.com/nyeinkokoaung404/V2ray-Configs/main/All_Configs_Sub.txt
 https://raw.githubusercontent.com/nyeinkokoaung404/V2ray-Configs/main/Sub1.txt
 https://raw.githubusercontent.com/nyeinkokoaung404/V2ray-Configs/main/Sub2.txt
@@ -45,5 +42,7 @@ https://raw.githubusercontent.com/nyeinkokoaung404/V2ray-Configs/main/Sub6.txt
 https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY.txt
 https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt
 https://raw.githubusercontent.com/shaoyouvip/free/main/mihomo.yaml
-https://raw.githubusercontent.com/ts-sf/fly/main/clash
 https://raw.githubusercontent.com/wenxig/free-nodes-sub/main/clash_template.yaml
+https://raw.githubusercontent.com/yy1588133/proxy-pool/main/clash.yaml
+https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml
+https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/extra_clash_config.yaml
